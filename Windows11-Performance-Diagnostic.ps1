@@ -206,4 +206,4 @@ Write-Host "Diagnostic Complete!" -ForegroundColor Cyan
 Write-Host "=====================================" -ForegroundColor Cyan
 Write-Host ""
 Write-Host "To export this report, run:" -ForegroundColor Gray
-Write-Host ".\Windows11-Performance-Diagnostic.ps1 | Out-File -FilePath diagnostic-report.txt" -ForegroundColor Gray
+Write-Host '.\Windows11-Performance-Diagnostic.ps1 | Out-File -FilePath diagnostic-report.txt' -ForegroundColor Gray
